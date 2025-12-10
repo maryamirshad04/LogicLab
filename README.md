@@ -6,6 +6,10 @@ A Visual Digital Logic Simulator - Simple, Fast, Modular
 ![License](https://img.shields.io/badge/License-MIT-orange)
 
 ---
+## Demo Video
+https://github.com/tayyabafatima08/Logi-Sim/blob/main/assets/logisim.mp4
+
+---
 
 ## ✨ Features
 - Create projects with multiple circuits
